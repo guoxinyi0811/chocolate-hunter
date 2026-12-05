@@ -1,0 +1,25 @@
+# Chocolate Hunter
+
+极简加拿大巧克力目录。React + TypeScript + Vite，无运行时后端依赖。
+
+## 开发
+
+Node.js 24：`npm ci`、`npm run dev`。验证：`npm test`、`npm run build`。生产预览：`npm run preview`。
+
+## 维护内容
+
+编辑 `src/data/catalog.json`。品牌、产品、奖项独立于界面；保留已有 ID，避免丢失用户勾选关联。产品奖项数组支持多个赛事、年份和奖牌。每个奖项必须有官方 `source` 链接。无完整单品资料的品牌保留空列表，用户可自行添加，不推测产品名称或奖项。
+
+首批品牌来自用户提供的加拿大调研资料，剔除了其中的海外品牌 ChocoMe 和 Coppeneur。具体获奖产品来自 2026 International Chocolate Awards 加拿大赛和世界赛官方名单。Steven Tran 的四款风味来自用户资料。品牌介绍沿用用户资料；不表示实时库存、完整产品目录或独立核实的地址。官方奖项以自绘奖章及赛事文字呈现，不使用赛事官方商标。
+
+## 个人记录
+
+当前设备 `localStorage` 存储已尝 ID 和自定义产品。设置中可导出 JSON 备份，导入时验证后合并。记录不会上传到 GitHub 或托管端；不同设备不会自动同步。未来可以替换 `src/records.mjs` 及 App 内存储适配层接入数据库。
+
+## 页面和部署
+
+品牌独立 URL：`/#/brand/<id>`，支持直接打开、刷新和浏览器返回。部署 `dist/` 到任意 HTTPS 静态托管；GitHub Actions 自动验证测试与构建。Sites 配置在 `.openai/hosting.json`。
+
+PWA manifest、192/512px 图标及构建生成的 service worker 支持添加到主屏幕与离线打开。先在线访问以缓存，主屏幕安装方式取决于浏览器。私人 Sites 的登录由托管服务负责，安装应用不会绕过登录。
+
+`scripts/import-seed.mjs` 为首批导入脚本，依赖原始附件，只作为来源追溯；日常直接维护 JSON。`scripts/build-offline.mjs` 在构建后用内容哈希生成缓存版本。

@@ -1,0 +1,1379 @@
+[
+  {
+    "id": "mellis-chocolate",
+    "name": "Mellis Chocolate",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "国际获奖 Bonbon，花香、茶香、水果、日式风味",
+    "products": [
+      {
+        "id": "mellis-chocolate--passion-fruit",
+        "name": "Passion Fruit",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--apricot-osmanthus",
+        "name": "Apricot Osmanthus",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--grapefruit-geranium",
+        "name": "Grapefruit Geranium",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.mellischocolate.com"
+  },
+  {
+    "id": "onyx-chocolates",
+    "name": "ONYX Chocolates",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "亚洲创意夹心，班兰、芝麻、焙茶、味噌，风味辨识度高",
+    "products": []
+  },
+  {
+    "id": "chocolat-de-kat",
+    "name": "Chocolat de Kat",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "现代艺术 Bonbon，多层夹心、甜点风味",
+    "products": []
+  },
+  {
+    "id": "soma-chocolatemaker",
+    "name": "SOMA Chocolatemaker",
+    "region": "Toronto / GTA",
+    "type": "Chocolate maker",
+    "intro": "国际获奖综合品牌，可可品质、松露、创意巧克力板",
+    "products": []
+  },
+  {
+    "id": "steven-tran-chocolatier-patissier",
+    "name": "Steven Tran Chocolatier Pâtissier",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "法式甜点师品牌，亚洲水果、茶香甘纳许，顾客口碑很好",
+    "products": [
+      {
+        "id": "steven-tran-chocolatier-patissier--flavour-0",
+        "name": "黑芝麻",
+        "awards": []
+      },
+      {
+        "id": "steven-tran-chocolatier-patissier--flavour-1",
+        "name": "黑加仑伯爵茶",
+        "awards": []
+      },
+      {
+        "id": "steven-tran-chocolatier-patissier--flavour-2",
+        "name": "椰子柚子",
+        "awards": []
+      },
+      {
+        "id": "steven-tran-chocolatier-patissier--flavour-3",
+        "name": "越南咖啡",
+        "awards": []
+      }
+    ]
+  },
+  {
+    "id": "stubbe-chocolates-toronto",
+    "name": "Stubbe Chocolates Toronto",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "传统德式巧克力、杏仁膏、坚果 Praline、酒心",
+    "products": []
+  },
+  {
+    "id": "chachalate-chocolate",
+    "name": "Chachalate Chocolate",
+    "region": "Toronto / GTA",
+    "type": "Bean-to-Bar",
+    "intro": "获奖 Bean-to-Bar，尤其擅长茶香和桂花巧克力",
+    "products": [
+      {
+        "id": "chachalate-chocolate--silver-tip-jasmine-tea",
+        "name": "Silver Tip Jasmine Tea",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chachalate-chocolate--golden-osmanthus",
+        "name": "Golden Osmanthus",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://lovechachalate.com"
+  },
+  {
+    "id": "soul-chocolate",
+    "name": "Soul Chocolate",
+    "region": "Toronto / GTA",
+    "type": "Bean-to-Bar",
+    "intro": "单一产地巧克力，自有工厂，可参加制作课程",
+    "products": []
+  },
+  {
+    "id": "chocosol-traders",
+    "name": "ChocoSol Traders",
+    "region": "Toronto / GTA",
+    "type": "Bean-to-Bar",
+    "intro": "墨西哥可可文化、石磨、植物基，质地较原始",
+    "products": []
+  },
+  {
+    "id": "choc-oh-toronto",
+    "name": "Choc Oh! Toronto",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "珠宝造型 Bonbon、意式冰淇淋",
+    "products": []
+  },
+  {
+    "id": "laura-slack",
+    "name": "Laura Slack",
+    "region": "Toronto / GTA",
+    "type": "Bonbon",
+    "intro": "艺术巧克力、骷髅松露、焦糖夹心",
+    "products": []
+  },
+  {
+    "id": "cho-kwok-lat",
+    "name": "Cho-Kwok-Lat",
+    "region": "Toronto / GTA",
+    "type": "Chocolate maker",
+    "intro": "专业获奖甜点师，现代法式巧克力制品",
+    "products": []
+  },
+  {
+    "id": "quest-xo",
+    "name": "QUEST XO",
+    "region": "Toronto / GTA",
+    "type": "Chocolate maker",
+    "intro": "色彩鲜艳的创意手工巧克力、礼品",
+    "products": []
+  },
+  {
+    "id": "aline-nasseh",
+    "name": "Aline Nasseh",
+    "region": "Toronto / GTA",
+    "type": "Chocolate maker",
+    "intro": "Markham 手工精品巧克力工作室",
+    "products": []
+  },
+  {
+    "id": "spice-isle",
+    "name": "Spice Isle",
+    "region": "Toronto / GTA",
+    "type": "Bean-to-Bar",
+    "intro": "格林纳达单一产地可可，2026 ICA 加拿大银奖",
+    "products": [
+      {
+        "id": "spice-isle--100-classic-dark-chocolate",
+        "name": "100% Classic Dark Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://spiceislechocolate.com/"
+  },
+  {
+    "id": "qantu",
+    "name": "Qantu",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "国际获奖，秘鲁可可、细腻花果香",
+    "products": [
+      {
+        "id": "qantu--malingas-75",
+        "name": "Malingas 75%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--gran-blanco-70",
+        "name": "Gran Blanco 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--chaska-70",
+        "name": "Chaska 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--dark-milk-60-oh-la-vache",
+        "name": "Dark Milk 60% Oh La Vache!",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--milk-55-maple-moo-ments",
+        "name": "Milk 55% Maple Moo…ments",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.qantuchocolate.com"
+  },
+  {
+    "id": "kasama",
+    "name": "Kasama",
+    "region": "British Columbia",
+    "type": "Bean-to-Bar",
+    "intro": "国际获奖，菲律宾可可、茶酒水果调味",
+    "products": [
+      {
+        "id": "kasama--70-nantou",
+        "name": "70% Nantou",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-costa-esmeraldas",
+        "name": "70% Costa Esmeraldas",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-tuao",
+        "name": "70% Tuao",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--goat-s-milk",
+        "name": "Goat’s Milk",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--single-malt",
+        "name": "Single Malt",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--ocean-mysteries",
+        "name": "Ocean Mysteries",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--tanduay-rum",
+        "name": "Tanduay Rum",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--forest-sea",
+        "name": "Forest & Sea",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--strawberry-white",
+        "name": "Strawberry White",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--raspberry-white",
+        "name": "Raspberry White",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--durian-white",
+        "name": "Durian White",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--calamansi-white-chocolate",
+        "name": "Calamansi White Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://kasamachocolate.com"
+  },
+  {
+    "id": "hummingbird",
+    "name": "Hummingbird",
+    "region": "Ontario",
+    "type": "Bean-to-Bar",
+    "intro": "国际获奖，经典黑巧、海盐，品质稳定",
+    "products": [
+      {
+        "id": "hummingbird--cap-haitien-70",
+        "name": "Cap Haitien 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--hispaniola-70",
+        "name": "Hispaniola 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.hummingbirdchocolate.com"
+  },
+  {
+    "id": "sirene",
+    "name": "Sirene",
+    "region": "British Columbia",
+    "type": "Bean-to-Bar",
+    "intro": "单一庄园可可，风味干净，专业品鉴型",
+    "products": []
+  },
+  {
+    "id": "allo-simonne",
+    "name": "Allo Simonne",
+    "region": "Québec",
+    "type": "Chocolate maker",
+    "intro": "获奖 Gianduja、榛子酱、多层夹心",
+    "products": [
+      {
+        "id": "allo-simonne--chocolat-noir-jaguar-70",
+        "name": "Chocolat Noir Jaguar 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--chocolat-noir-70-au-whisky",
+        "name": "Chocolat Noir 70% Au Whisky",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-au-gianduja-sarrasin-et-melilot",
+        "name": "Barre Au Gianduja, Sarrasin Et Melilot",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-au-gianduja",
+        "name": "Barre Au Gianduja",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-au-gianduja-et-grue-de-cacao",
+        "name": "Barre Au Gianduja Et Grué de Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-au-gianduja-et-noisettes-entieres",
+        "name": "Barre Au Gianduja Et Noisettes Entières",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--chocolat-aux-framboises-et-citron",
+        "name": "Chocolat Aux Framboises Et Citron",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-sarrasin-buckwheat-spread",
+        "name": "Tartinade Sarrasin / Buckwheat spread",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-chocolat-jaguar-spread",
+        "name": "Tartinade Chocolat Jaguar / Spread",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.allosimonne.com"
+  },
+  {
+    "id": "desbarres",
+    "name": "DesBarres",
+    "region": "Ontario",
+    "type": "Bean-to-Bar",
+    "intro": "获奖小批次巧克力，香料、单一产地",
+    "products": [
+      {
+        "id": "desbarres--ambanja-72",
+        "name": "Ambanja 72%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--o-payo-72",
+        "name": "O’payo 72%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--maya-mountain-72",
+        "name": "Maya Mountain 72 %",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--black-pepper-cardamom-72",
+        "name": "Black Pepper Cardamom 72%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--only-in-canada-72",
+        "name": "Only in Canada 72%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.desbarreschocolate.com"
+  },
+  {
+    "id": "palette-de-bine",
+    "name": "Palette de Bine",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "高端微批次，枫糖、本地食材",
+    "products": [
+      {
+        "id": "palette-de-bine--kahalu-u-hawaii-70",
+        "name": "Kahalu’u Hawaii 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://palettedebine.com"
+  },
+  {
+    "id": "etat-de-choc",
+    "name": "État de choc",
+    "region": "Québec",
+    "type": "Chocolate maker",
+    "intro": "自有获奖巧克力兼全球精品选品店",
+    "products": [
+      {
+        "id": "etat-de-choc--erable",
+        "name": "Érable",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--blanc-vanille",
+        "name": "Blanc + Vanille",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.etatdechoc.com"
+  },
+  {
+    "id": "the-organic-house",
+    "name": "The Organic House",
+    "region": "Ontario",
+    "type": "Bean-to-Bar",
+    "intro": "获奖创意巧克力，面包、香料、热带水果",
+    "products": [
+      {
+        "id": "the-organic-house--nature-s-candy-soursop-70",
+        "name": "Nature’s Candy – Soursop 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--kumquat-dark-madagascar-70",
+        "name": "Kumquat Dark Madagascar 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--rosemary-focaccia-65-thailand",
+        "name": "Rosemary Focaccia 65% Thailand",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--cinnamon-bun-65-thailand",
+        "name": "Cinnamon Bun 65% Thailand",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.theorganichouse.ca"
+  },
+  {
+    "id": "common-ground-cacao",
+    "name": "Common Ground Cacao",
+    "region": "Canada",
+    "type": "Bean-to-Bar",
+    "intro": "获奖产地巧克力、热带水果及甜点风味",
+    "products": [
+      {
+        "id": "common-ground-cacao--maranon-single-origin-72",
+        "name": "Maranon – Single origin 72%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--mazamari-single-origin-53",
+        "name": "Mazamari Single Origin 53%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--pineapple-habanero-coconut-54",
+        "name": "Pineapple Habanero Coconut 54%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--caramel-vanilla-creme-brulee",
+        "name": "Caramel Vanilla Creme Brulee",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.vancouverpastryschool.com"
+  },
+  {
+    "id": "black-jaguar",
+    "name": "Black Jaguar",
+    "region": "British Columbia",
+    "type": "Bean-to-Bar",
+    "intro": "稀有可可、Dark Milk、Macambo",
+    "products": [
+      {
+        "id": "black-jaguar--dark-milk",
+        "name": "Dark Milk",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.blackjaguarchocolate.com"
+  },
+  {
+    "id": "avanaa",
+    "name": "Avanaa",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "小批次、单一产地、现代极简风格",
+    "products": []
+  },
+  {
+    "id": "evertide",
+    "name": "Evertide",
+    "region": "Nova Scotia",
+    "type": "Bean-to-Bar",
+    "intro": "微批次黑巧，姜、青柠等调味",
+    "products": []
+  },
+  {
+    "id": "dwn",
+    "name": "DWN",
+    "region": "Ontario",
+    "type": "Chocolate maker",
+    "intro": "创意巧克力板、Bonbon、当地食材",
+    "products": []
+  },
+  {
+    "id": "centre-main",
+    "name": "Centre & Main",
+    "region": "Ontario",
+    "type": "Chocolate maker",
+    "intro": "本地农产品、草本、创意风味",
+    "products": []
+  },
+  {
+    "id": "choco-de-lea",
+    "name": "Choco de Léa",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "植物基 Bean-to-Bar，获奖黑巧",
+    "products": [
+      {
+        "id": "choco-de-lea--o-tuma-70",
+        "name": "O’tuma 70%",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://www.chocodelea.ca/"
+  },
+  {
+    "id": "camilo-s",
+    "name": "Camilo's",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "拉丁美洲产地可可",
+    "products": []
+  },
+  {
+    "id": "chaleur-b",
+    "name": "Chaleur B",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "小批次、单一产地、纯粹黑巧",
+    "products": []
+  },
+  {
+    "id": "chocolat-dicitte",
+    "name": "Chocolat Dicitte",
+    "region": "Québec",
+    "type": "Bean-to-Bar",
+    "intro": "精品产地巧克力",
+    "products": []
+  },
+  {
+    "id": "cocoaro",
+    "name": "Cocoaro",
+    "region": "British Columbia",
+    "type": "Bean-to-Bar",
+    "intro": "获奖创意调味、日式食材",
+    "products": [
+      {
+        "id": "cocoaro--strawberry-shiso",
+        "name": "Strawberry Shiso",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://cocoaro.ca"
+  },
+  {
+    "id": "finnia",
+    "name": "Finnia",
+    "region": "Ontario",
+    "type": "Bean-to-Bar",
+    "intro": "单一产地、加拿大枫糖、奶巧",
+    "products": []
+  },
+  {
+    "id": "schoki",
+    "name": "Schoki",
+    "region": "Canada",
+    "type": "Bean-to-Bar",
+    "intro": "小批次巧克力，特色奶制品配方",
+    "products": [
+      {
+        "id": "schoki--madagascar-62-buttermilk",
+        "name": "Madagascar 62% Buttermilk",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.schokichocolate.com"
+  },
+  {
+    "id": "living-lotus",
+    "name": "Living Lotus",
+    "region": "British Columbia",
+    "type": "Bean-to-Bar",
+    "intro": "植物基、单一产地巧克力",
+    "products": []
+  },
+  {
+    "id": "habitual",
+    "name": "Habitual",
+    "region": "Ontario",
+    "type": "Bean-to-Bar",
+    "intro": "Bean-to-Bar、小批次制作",
+    "products": []
+  },
+  {
+    "id": "cacao-life",
+    "name": "Cacao Life",
+    "region": "British Columbia",
+    "type": "Bean-to-Bar",
+    "intro": "秘鲁可可、产地风味",
+    "products": []
+  },
+  {
+    "id": "monde-du-chocolat",
+    "name": "Monde du Chocolat",
+    "region": "Canada",
+    "type": "Bonbon",
+    "intro": "国际获奖，亚洲茶香、热带水果",
+    "products": [
+      {
+        "id": "monde-du-chocolat--lychee-osmanthus",
+        "name": "Lychee Osmanthus",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "monde-du-chocolat--guava-camellia-oolong",
+        "name": "Guava Camellia Oolong",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.mondeduchocolat.com"
+  },
+  {
+    "id": "beta5",
+    "name": "BETA5",
+    "region": "British Columbia",
+    "type": "Bonbon",
+    "intro": "现代甜点师风格，几何造型、多层夹心",
+    "products": []
+  },
+  {
+    "id": "jacek",
+    "name": "JACEK",
+    "region": "Alberta",
+    "type": "Bonbon",
+    "intro": "创意甜点、焦化黄油、坚果、茶香",
+    "products": []
+  },
+  {
+    "id": "the-chocolate-lab",
+    "name": "The Chocolate Lab",
+    "region": "Alberta",
+    "type": "Bonbon",
+    "intro": "现代手绘 Bonbon、实验性风味",
+    "products": []
+  },
+  {
+    "id": "wild-sweets",
+    "name": "Wild Sweets",
+    "region": "British Columbia",
+    "type": "Bonbon",
+    "intro": "专业巧克力师、分子料理及现代甜点工艺",
+    "products": []
+  },
+  {
+    "id": "guild-chocolates",
+    "name": "Guild Chocolates",
+    "region": "Ontario",
+    "type": "Bonbon",
+    "intro": "2026 ICA 获奖，植物香气、创意焦糖",
+    "products": [
+      {
+        "id": "guild-chocolates--aroma-white-cedar",
+        "name": "Aroma: White Cedar",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      },
+      {
+        "id": "guild-chocolates--revolution-lemon-black-currant",
+        "name": "Revolution: Lemon + Black Currant",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.guildchocolates.com"
+  },
+  {
+    "id": "the-jewelled-cocoa-bean",
+    "name": "The Jewelled Cocoa Bean",
+    "region": "Canada",
+    "type": "Bonbon",
+    "intro": "2026 ICA 获奖，坚果夹心",
+    "products": [
+      {
+        "id": "the-jewelled-cocoa-bean--salted-caramel-pecan-bonbon",
+        "name": "Salted Caramel Pecan Bonbon",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "http://www.thejewelledcocoabean.com"
+  },
+  {
+    "id": "chocolat-boreal",
+    "name": "Chocolat Boréal",
+    "region": "Québec",
+    "type": "Bonbon",
+    "intro": "创意手工巧克力、北方风味",
+    "products": []
+  },
+  {
+    "id": "chocolats-favoris",
+    "name": "Chocolats Favoris",
+    "region": "Québec",
+    "type": "Bonbon",
+    "intro": "大众精品、巧克力蘸酱及夹心",
+    "products": []
+  },
+  {
+    "id": "anna-stubbe",
+    "name": "Anna Stubbe",
+    "region": "Ontario",
+    "type": "Bonbon",
+    "intro": "德式家族工艺、传统松露",
+    "products": []
+  },
+  {
+    "id": "constance-popp",
+    "name": "Constance Popp",
+    "region": "Manitoba",
+    "type": "Bonbon",
+    "intro": "手工巧克力、加拿大本地食材",
+    "products": []
+  },
+  {
+    "id": "rogers-chocolates",
+    "name": "Rogers' Chocolates",
+    "region": "British Columbia",
+    "type": "Bonbon",
+    "intro": "百年传统品牌，奶油夹心、Victoria Creams",
+    "products": []
+  },
+  {
+    "id": "purdys",
+    "name": "Purdys",
+    "region": "British Columbia",
+    "type": "Bonbon",
+    "intro": "大众高级巧克力，榛子夹心、性价比",
+    "products": []
+  }
+]
