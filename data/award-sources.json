@@ -1,0 +1,30 @@
+{
+  "checkedOn": "2026-12-05",
+  "sources": [
+    "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/",
+    "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/",
+    "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/",
+    "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/",
+    "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/",
+    "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/",
+    "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/",
+    "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/",
+    "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/",
+    "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/",
+    "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/",
+    "https://academyofchocolate.org.uk/awards/2026/",
+    "https://academyofchocolate.org.uk/awards/2025/",
+    "https://academyofchocolate.org.uk/awards/2024/",
+    "https://academyofchocolate.org.uk/awards/2023/",
+    "https://academyofchocolate.org.uk/awards/2022/",
+    "https://academyofchocolate.org.uk/awards/2021/",
+    "https://academyofchocolate.org.uk/awards/2020/",
+    "https://academyofchocolate.org.uk/awards/2019/",
+    "https://academyofchocolate.org.uk/awards/2018/"
+  ],
+  "imageFallbacks": [
+    "common-ground-cacao",
+    "habitual",
+    "wild-sweets"
+  ]
+}

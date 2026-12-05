@@ -3,5 +3,6 @@ dist/
 .sites/
 .sites-runtime/
 .npm-cache/
+.research/
 *.tar.gz
 *.tsbuildinfo

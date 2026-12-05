@@ -41,9 +41,479 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "mellis-chocolate--milk-oolong-strawberry",
+        "name": "Milk Oolong Strawberry",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--kujira-whisky",
+        "name": "Kujira Whisky",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--mango-vanilla",
+        "name": "Mango Vanilla",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--black-sesame-tangyuan",
+        "name": "Black Sesame Tangyuan",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--baijiu-expression",
+        "name": "Baijiu Expression",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--guava-sake",
+        "name": "Guava Sake",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--pandan-makrut",
+        "name": "Pandan Makrut",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--kinako",
+        "name": "Kinako",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--kiwi-tonka",
+        "name": "Kiwi Tonka",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--dark-no-3",
+        "name": "Dark No.3",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--jasmine-dark",
+        "name": "Jasmine Dark",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--eggnog",
+        "name": "Eggnog",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--strawberry-mochi",
+        "name": "Strawberry Mochi",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--blueberry-speculoos",
+        "name": "Blueberry Speculoos",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--espresso-biscotti",
+        "name": "Espresso Biscotti",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--malt-crunch",
+        "name": "Malt Crunch",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--passion-salted-caramel",
+        "name": "Passion Salted Caramel",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--zorzal-estate",
+        "name": "Zorzal Estate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--nikka-whisky",
+        "name": "Nikka Whisky",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--black-forest",
+        "name": "Black Forest",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--brown-sugar-milk-tea",
+        "name": "Brown Sugar Milk Tea",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--cacao-fruit",
+        "name": "Cacao Fruit",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--matcha-cassis",
+        "name": "Matcha Cassis",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--cherry-blossom",
+        "name": "Cherry Blossom",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--chrysanthemum",
+        "name": "Chrysanthemum",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--high-mountain-oolong",
+        "name": "High Mountain Oolong",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--london-fog",
+        "name": "London Fog",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--yuzu-salted-caramel",
+        "name": "Yuzu Salted Caramel",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--pear-sake",
+        "name": "Pear Sake",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--strawberry-shortcake",
+        "name": "Strawberry Shortcake",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--mango-rose",
+        "name": "Mango Rose",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--buckthorn-vanilla",
+        "name": "Buckthorn Vanilla",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--maple-pine-nut",
+        "name": "Maple Pine Nut",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--ume-white-sesame",
+        "name": "Ume White Sesame",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "mellis-chocolate--pineapple-tatin",
+        "name": "Pineapple Tatin",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://www.mellischocolate.com"
+    "website": "https://mellischocolate.com/",
+    "image": "./brands/mellis-chocolate.svg",
+    "imageSource": "https://mellischocolate.com/cdn/shop/files/mellis_x60.svg?v=1716842694"
   },
   {
     "id": "onyx-chocolates",
@@ -51,7 +521,10 @@
     "region": "Toronto / GTA",
     "type": "Bonbon",
     "intro": "亚洲创意夹心，班兰、芝麻、焙茶、味噌，风味辨识度高",
-    "products": []
+    "products": [],
+    "website": "https://onyxchocolates.com/",
+    "image": "./brands/onyx-chocolates.png",
+    "imageSource": "https://onyxchocolates.com/cdn/shop/files/ONYX_Logo_Black_cropped.png?crop=center&height=113&v=1618279089&width=300"
   },
   {
     "id": "chocolat-de-kat",
@@ -59,7 +532,10 @@
     "region": "Toronto / GTA",
     "type": "Bonbon",
     "intro": "现代艺术 Bonbon，多层夹心、甜点风味",
-    "products": []
+    "products": [],
+    "website": "https://chocolatdekat.com/",
+    "image": "./brands/chocolat-de-kat.svg",
+    "imageSource": "https://chocolatdekat.com/cdn/shop/files/logo_26d9bb1f-8e35-4daf-b199-7f1a9b88dbd2.svg?v=1755072285&width=360"
   },
   {
     "id": "soma-chocolatemaker",
@@ -67,7 +543,95 @@
     "region": "Toronto / GTA",
     "type": "Chocolate maker",
     "intro": "国际获奖综合品牌，可可品质、松露、创意巧克力板",
-    "products": []
+    "products": [
+      {
+        "id": "soma-chocolatemaker--arauca-colombia-70",
+        "name": "Arauca, Colombia 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "soma-chocolatemaker--porcelana-venezuela-70",
+        "name": "Porcelana, Venezuela 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "soma-chocolatemaker--arcana-100",
+        "name": "Arcana 100%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "soma-chocolatemaker--old-school-milk-chuao",
+        "name": "Old School MIlk (Chuao)",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "soma-chocolatemaker--vanua-fiji-milk-55",
+        "name": "Vanua, Fiji MIlk 55%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "soma-chocolatemaker--mango-chili-bar",
+        "name": "Mango Chili Bar",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "soma-chocolatemaker--raspberry-bar",
+        "name": "Raspberry Bar",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      }
+    ],
+    "website": "https://www.somachocolate.com/",
+    "image": "./brands/soma-chocolatemaker.png",
+    "imageSource": "https://www.somachocolate.com/cdn/shop/t/22/assets/logo.png?v=169941866431694912621790000239"
   },
   {
     "id": "steven-tran-chocolatier-patissier",
@@ -96,7 +660,10 @@
         "name": "越南咖啡",
         "awards": []
       }
-    ]
+    ],
+    "website": "https://steventranchocolates.com/",
+    "image": "./brands/steven-tran-chocolatier-patissier.png",
+    "imageSource": "https://steventranchocolates.com/cdn/shop/files/steventran_logo.png?height=75&v=1756956956"
   },
   {
     "id": "stubbe-chocolates-toronto",
@@ -104,7 +671,10 @@
     "region": "Toronto / GTA",
     "type": "Bonbon",
     "intro": "传统德式巧克力、杏仁膏、坚果 Praline、酒心",
-    "products": []
+    "products": [],
+    "website": "https://www.stubbechocolates.com/",
+    "image": "./brands/stubbe-chocolates-toronto.jpg",
+    "imageSource": "https://www.stubbechocolates.com/uploads/b/717fcaf0-583a-11eb-8709-71e329cface9/Stubbe%20Chocolates%202021.jpg"
   },
   {
     "id": "chachalate-chocolate",
@@ -138,7 +708,9 @@
         ]
       }
     ],
-    "website": "http://lovechachalate.com"
+    "website": "https://lovechachalate.com/",
+    "image": "./brands/chachalate-chocolate.png",
+    "imageSource": "https://lovechachalate.com/cdn/shop/files/LOGO_chachalate_PinkBlue_Wavy.png?v=1768605497&width=600"
   },
   {
     "id": "soul-chocolate",
@@ -146,7 +718,10 @@
     "region": "Toronto / GTA",
     "type": "Bean-to-Bar",
     "intro": "单一产地巧克力，自有工厂，可参加制作课程",
-    "products": []
+    "products": [],
+    "website": "https://www.soulchocolate.com/",
+    "image": "./brands/soul-chocolate.png",
+    "imageSource": "https://www.soulchocolate.com/cdn/shop/files/SOUL-WORDMARK_ba557fe3-1d01-459c-a176-94e3d222784c_360x.png?v=1656174383"
   },
   {
     "id": "chocosol-traders",
@@ -154,7 +729,10 @@
     "region": "Toronto / GTA",
     "type": "Bean-to-Bar",
     "intro": "墨西哥可可文化、石磨、植物基，质地较原始",
-    "products": []
+    "products": [],
+    "website": "https://chocosoltraders.com/",
+    "image": "./brands/chocosol-traders.png",
+    "imageSource": "https://chocosoltraders.com/cdn/shop/files/CHOCOSOL.STONE.LOGO.WITHTAG_e41d1b2c-5935-4fb4-9fd4-45ac7a873ae2.png?v=1698065839&width=600"
   },
   {
     "id": "choc-oh-toronto",
@@ -162,7 +740,9 @@
     "region": "Toronto / GTA",
     "type": "Bonbon",
     "intro": "珠宝造型 Bonbon、意式冰淇淋",
-    "products": []
+    "products": [],
+    "image": "./brands/choc-oh-toronto.png",
+    "imageSource": "https://supportontariomade.ca/ajax/thumb/?sizex=800&file=6849858888fe3.jpg"
   },
   {
     "id": "laura-slack",
@@ -170,7 +750,10 @@
     "region": "Toronto / GTA",
     "type": "Bonbon",
     "intro": "艺术巧克力、骷髅松露、焦糖夹心",
-    "products": []
+    "products": [],
+    "website": "https://lauraslack.com/",
+    "image": "./brands/laura-slack.jpg",
+    "imageSource": "https://lauraslack.com/cdn/shop/files/LSCA_Official_Logo_Gold_Gradient.jpg?v=1613687501&width=600"
   },
   {
     "id": "cho-kwok-lat",
@@ -178,7 +761,10 @@
     "region": "Toronto / GTA",
     "type": "Chocolate maker",
     "intro": "专业获奖甜点师，现代法式巧克力制品",
-    "products": []
+    "products": [],
+    "website": "https://chokwoklat.com/",
+    "image": "./brands/cho-kwok-lat.svg",
+    "imageSource": "https://chokwoklat.com/wp-content/uploads/2025/05/chokwoklat-logo.svg"
   },
   {
     "id": "quest-xo",
@@ -186,7 +772,10 @@
     "region": "Toronto / GTA",
     "type": "Chocolate maker",
     "intro": "色彩鲜艳的创意手工巧克力、礼品",
-    "products": []
+    "products": [],
+    "website": "https://questxo.com/",
+    "image": "./brands/quest-xo.png",
+    "imageSource": "https://questxo.com/cdn/shop/files/quest-xo-chocolate-logo-blue.png?v=1728962224&width=600"
   },
   {
     "id": "aline-nasseh",
@@ -194,7 +783,10 @@
     "region": "Toronto / GTA",
     "type": "Chocolate maker",
     "intro": "Markham 手工精品巧克力工作室",
-    "products": []
+    "products": [],
+    "website": "https://www.alinenasseh.com/",
+    "image": "./brands/aline-nasseh.png",
+    "imageSource": "https://www.alinenasseh.com/wp-content/uploads/2023/06/Logo-Aline-main.png"
   },
   {
     "id": "spice-isle",
@@ -216,7 +808,10 @@
         ]
       }
     ],
-    "website": "https://spiceislechocolate.com/"
+    "website": "https://spiceislechocolate.com/",
+    "image": "./brands/spice-isle.png",
+    "imageSource": "https://spiceislechocolate.com/cdn/shop/files/Primary_Logo_Inverse_c292a42b-2d07-442f-a1bd-e7849b933494.png?v=1759688399&width=600",
+    "imageBackground": "#38271f"
   },
   {
     "id": "qantu",
@@ -252,6 +847,48 @@
             "year": 2026,
             "medal": "silver",
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
           }
         ]
       },
@@ -270,6 +907,60 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
           }
         ]
       },
@@ -308,9 +999,551 @@
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "qantu--morropon-70",
+        "name": "Morropon 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--maple-and-fleur-de-sel-60",
+        "name": "Maple and Fleur de Sel 60%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--ipa-style-60",
+        "name": "IPA Style 60%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--dreams-of-cashmere-55",
+        "name": "Dreams of Cashmere 55%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--happiness-bar",
+        "name": "Happiness Bar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--premiere-fois-100-demetrio-huaccre",
+        "name": "Première Fois 100% Demetrio Huaccre",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--oh-la-vache",
+        "name": "Oh la Vache!",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--jean-duya",
+        "name": "Jean Duya",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--chuncho-70",
+        "name": "Chuncho 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--maple-fleur-de-sel",
+        "name": "Maple & Fleur de Sel",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--creme-de-la-creme-45",
+        "name": "Crème de la crème 45%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--oat-milq-50",
+        "name": "Oat Milq 50%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--bagua-70",
+        "name": "Bagua 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--premiere-fois-demetrio-huaccre-100",
+        "name": "Première Fois - Demetrio Huaccre 100%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--reve-de-cachemire-55",
+        "name": "Rêve de Cachemire 55%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--palo-santo",
+        "name": "Palo Santo",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--sea-buckthorn",
+        "name": "Sea Buckthorn",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--freestyle",
+        "name": "Freestyle",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--creme-de-la-creme",
+        "name": "Crème de la Crème",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--ole-d-avoine",
+        "name": "Olé D'Avoine",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--don-maximo-s-quest-80",
+        "name": "Don Maximo's Quest 80%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--coffee-break",
+        "name": "Coffee Break",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--silk-road",
+        "name": "Silk Road",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--chuncho-100",
+        "name": "Chuncho 100%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--aventure-moka",
+        "name": "Aventure Moka",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--junin-70",
+        "name": "Junin 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "qantu--maple-maras-fleur-de-sel",
+        "name": "Maple & Maras Fleur de Sel",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
       }
     ],
-    "website": "http://www.qantuchocolate.com"
+    "website": "https://en.qantuchocolate.com/",
+    "image": "./brands/qantu.jpg",
+    "imageSource": "https://static.wixstatic.com/media/e344ce_24cbcb4e1caf4a92aa351145d59ced5f%7Emv2_d_2000_1333_s_2.jpg/v1/fit/w_2500,h_1330,al_c/e344ce_24cbcb4e1caf4a92aa351145d59ced5f%7Emv2_d_2000_1333_s_2.jpg"
   },
   {
     "id": "kasama",
@@ -346,6 +1579,18 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
           }
         ]
       },
@@ -376,6 +1621,12 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
           }
         ]
       },
@@ -394,6 +1645,42 @@
             "year": 2026,
             "medal": "silver",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
           }
         ]
       },
@@ -424,6 +1711,24 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
           }
         ]
       },
@@ -460,6 +1765,36 @@
             "year": 2026,
             "medal": "silver",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
           }
         ]
       },
@@ -478,6 +1813,42 @@
             "year": 2026,
             "medal": "silver",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
           }
         ]
       },
@@ -508,11 +1879,277 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-changzhi",
+        "name": "70% Changzhi",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-kisinga",
+        "name": "70% Kisinga",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--100-tupi",
+        "name": "100% Tupi",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--lait-de-chevre",
+        "name": "Lait de Chèvre",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--spring-awakening",
+        "name": "Spring Awakening",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--earl-grey-tea",
+        "name": "Earl Grey Tea",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--blackberry-white",
+        "name": "Blackberry White",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-echague",
+        "name": "70% Echague",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--71-malvar",
+        "name": "71% Malvar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-jones",
+        "name": "70% Jones",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--100-kisinga",
+        "name": "100% Kisinga",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--wallflower-gin",
+        "name": "Wallflower Gin",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--70-davao",
+        "name": "70% Davao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--88-costa-esmeraldas",
+        "name": "88% Costa Esmeraldas",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "kasama--blueberry-lemon-lavender",
+        "name": "Blueberry Lemon Lavender",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
           }
         ]
       }
     ],
-    "website": "https://kasamachocolate.com"
+    "website": "https://kasamachocolate.com/",
+    "image": "./brands/kasama.png",
+    "imageSource": "https://kasamachocolate.com/wp-content/uploads/2020/05/Kasama-Logo_full-no-transparent.png"
   },
   {
     "id": "hummingbird",
@@ -536,6 +2173,36 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
           }
         ]
       },
@@ -548,11 +2215,517 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--zorzal-70",
+        "name": "Zorzal 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--london-fog",
+        "name": "London Fog",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--pb-joy",
+        "name": "PB & Joy",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--fleur-de-sel",
+        "name": "Fleur de Sel",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--peppermint",
+        "name": "Peppermint",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--maple",
+        "name": "Maple",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--orange",
+        "name": "Orange",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--hispaniola-85",
+        "name": "Hispaniola 85%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--tumaco-70",
+        "name": "Tumaco 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--tumaco-milk",
+        "name": "Tumaco Milk",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--tumaco",
+        "name": "Tumaco",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--toffee-nib",
+        "name": "Toffee Nib",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--dark-milk-tumaco",
+        "name": "Dark Milk Tumaco",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--bar-range",
+        "name": "Bar range",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--cap-haitien",
+        "name": "Cap-Haitien",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--copan-honduras-70",
+        "name": "Copan Honduras 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--reserva-zorzal-70",
+        "name": "Reserva Zorzal 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--honey-lavender",
+        "name": "Honey Lavender",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--mayan",
+        "name": "Mayan",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--gingerbread-spice",
+        "name": "Gingerbread Spice",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--copan-70",
+        "name": "Copan 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--maranon-peru",
+        "name": "Maranon Peru",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--maple-70",
+        "name": "Maple 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--copan-dark-milk",
+        "name": "Copan Dark Milk",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--mayan-spice",
+        "name": "Mayan Spice",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--orange-cardamom",
+        "name": "Orange Cardamom",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "hummingbird--orange-honey-spice-caramel",
+        "name": "Orange honey spice caramel",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
           }
         ]
       }
     ],
-    "website": "http://www.hummingbirdchocolate.com"
+    "website": "https://hummingbirdchocolate.com/",
+    "image": "./brands/hummingbird.png",
+    "imageSource": "https://hummingbirdchocolate.com/cdn/shop/files/Wide_Logo_2024_300x118.png?v=1713889853"
   },
   {
     "id": "sirene",
@@ -560,7 +2733,275 @@
     "region": "British Columbia",
     "type": "Bean-to-Bar",
     "intro": "单一庄园可可，风味干净，专业品鉴型",
-    "products": []
+    "products": [
+      {
+        "id": "sirene--pataxte",
+        "name": "Pataxte",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--mayan-spice",
+        "name": "Mayan Spice",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--lachua-dark-milk",
+        "name": "Lachua, Dark Milk",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--ch-abil",
+        "name": "Ch'abil",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--lachua-guatemala",
+        "name": "Lachua, Guatemala",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--anamalai-india",
+        "name": "Anamalai, India",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--soconusco-mexico",
+        "name": "Soconusco, Mexico",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--kokoa-kamili-100",
+        "name": "Kokoa Kamili, 100%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--lachua",
+        "name": "Lachua",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--soconusco",
+        "name": "Soconusco",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--costa-esmeraldas-100",
+        "name": "Costa Esmeraldas 100%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--100-costa-esmeraldas",
+        "name": "100% Costa Esmeraldas",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--old-friend",
+        "name": "Old Friend",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--alto-beni-bolivia",
+        "name": "Alto Beni, Bolivia",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--giff-s-criollo-dark-milk",
+        "name": "Giff's Criollo Dark Milk",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--lachua-73",
+        "name": "Lachua 73%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "sirene--chuao",
+        "name": "Chuao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://sirenechocolate.com/",
+    "image": "./brands/sirene.png",
+    "imageSource": "https://sirenechocolate.com/cdn/shop/files/Sirene_Chocolate_Logo.png?v=1709829599&width=600"
   },
   {
     "id": "allo-simonne",
@@ -724,9 +3165,419 @@
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "allo-simonne--barre-gianduja-grue-de-cacao",
+        "name": "Barre Gianduja & Grué de cacao",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-gianduja",
+        "name": "Barre Gianduja",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-gianduja-baies-de-genevrier-griottes",
+        "name": "Barre Gianduja, Baies de genévrier & griottes",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-gianduja-sarrasin-melilot",
+        "name": "Barre Gianduja, Sarrasin & Mélilot",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-chocolat-jaguar",
+        "name": "Tartinade Chocolat Jaguar",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-chocolat-noir",
+        "name": "Tartinade Chocolat Noir",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-sarrasin",
+        "name": "Tartinade Sarrasin",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-a-croquer-gianduja-grue-de-cacao",
+        "name": "Barre à croquer Gianduja & grué de cacao",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--barre-a-croquer-gianduja-sarrasin-melilot",
+        "name": "Barre à croquer Gianduja, sarrasin & mélilot",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--noisettes-chocolat-noir-sarrasin",
+        "name": "Noisettes, Chocolat Noir & Sarrasin",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--noisettes-chocolat-jaguar",
+        "name": "Noisettes & Chocolat Jaguar",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--noisettes-chocolat-noir",
+        "name": "Noisettes & Chocolat Noir",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--noisettes-chocolat-noir-cafe",
+        "name": "Noisettes Chocolat Noir & Café",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--nube-colombie-et-equateur-chocolat-noir-75-aux-fleurs-de-melilot",
+        "name": "Nube - Colombie et Équateur chocolat noir 75% aux fleurs de mélilot",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--reserva-equateur-chocolat-noir-jaguar-70",
+        "name": "Reserva - Équateur chocolat noir jaguar 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--chocolat-chaud-mexique-61-cacao-a-l-erable-et-tonka",
+        "name": "Chocolat chaud Mexique 61% cacao à l’érable et tonka",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--amande-lavande-et-pavot",
+        "name": "Amande, Lavande et Pavot",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--amande-ananas-coco",
+        "name": "Amande, Ananas, Coco",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--bleuets-au-chocolat-jaguar-a-la-fraise",
+        "name": "Bleuets au chocolat jaguar à la fraise",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--hazelnut-jaguar-chocolate",
+        "name": "Hazelnut & Jaguar Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--hazelnut-dark-chocolate-buckwheat",
+        "name": "Hazelnut, Dark Chocolate & Buckwheat",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--hazelnut-dark-chocolate",
+        "name": "Hazelnut & Dark Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--white-jaguar-pistachios-matcha-spread",
+        "name": "White jaguar, Pistachios & Matcha Spread",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--huila-75",
+        "name": "Huila 75%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--gianduja-and-cacao-nibs-bar",
+        "name": "Gianduja and Cacao Nibs Bar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--gianduja-whole-hazelnuts-chocolate-bar",
+        "name": "Gianduja & Whole Hazelnuts Chocolate Bar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--gianduja-juniper-and-cherries-bar",
+        "name": "Gianduja, Juniper and Cherries Bar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--gianduja-buckwheat-and-melilot-bar",
+        "name": "Gianduja, Buckwheat and Mélilot Bar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-chocolat-noir-sarrasin",
+        "name": "Tartinade Chocolat noir & Sarrasin",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--tartinade-noisette-chocolat-jaguar",
+        "name": "Tartinade Noisette & Chocolat Jaguar",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--70-zorzal-republique-dominicaine",
+        "name": "70% Zorzal, Republique Dominicaine",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--74-sierra-nevada-colombie",
+        "name": "74% Sierra Nevada, Colombie",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--chocolat-jaguar-70-theobromas",
+        "name": "Chocolat Jaguar 70% Theobromas",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "allo-simonne--68-a-l-erable-agrofloresta-mexique",
+        "name": "68% à l’érable, Agrofloresta, Mexique",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://www.allosimonne.com"
+    "website": "https://allosimonne.com/",
+    "image": "./brands/allo-simonne.jpg",
+    "imageSource": "https://allosimonne.com/cdn/shop/files/AlloSimonne_Logo_Noir_CMJN.jpg?v=1722355174&width=300"
   },
   {
     "id": "desbarres",
@@ -744,6 +3595,36 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
           }
         ]
       },
@@ -768,6 +3649,36 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
           }
         ]
       },
@@ -786,6 +3697,18 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
           }
         ]
       },
@@ -806,9 +3729,599 @@
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "desbarres--ambanja-85",
+        "name": "Ambanja 85%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--dominicana-72",
+        "name": "Dominicana 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--kilombero-72",
+        "name": "Kilombero 72%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--monte-grande-72",
+        "name": "Monte Grande 72 %",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--semuliki-forest-72",
+        "name": "Semuliki Forest 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--johnson-mountain-100",
+        "name": "Johnson Mountain 100%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--black-pepper-cardamom",
+        "name": "Black Pepper Cardamom",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--orange-spice",
+        "name": "Orange Spice",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--raspberry-cordial",
+        "name": "Raspberry Cordial",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--zafara",
+        "name": "Zafara",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--kilombero-88",
+        "name": "Kilombero 88%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--johnson-mountain-72",
+        "name": "Johnson Mountain 72%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--100-jamaica-bar",
+        "name": "100% Jamaica bar",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--kindred-spirits-raspberry-cordial",
+        "name": "Kindred Spirits Raspberry Cordial",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--ambanja-85-madagascar",
+        "name": "Ambanja 85% (Madagascar)",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--semuliki-72",
+        "name": "Semuliki 72%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--maya-mountain-dark-chocolate-72",
+        "name": "Maya Mountain Dark Chocolate 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--ambanja-72-dark-chocolate",
+        "name": "Ambanja 72% Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--o-payo-72-dark-chocolate",
+        "name": "O'Payo 72% Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--semuliki-dark-chocolate-90",
+        "name": "Semuliki Dark Chocolate 90%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--apricot-bergamot-72-dark-chocolate",
+        "name": "Apricot Bergamot 72% Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--only-in-canada-dark-chocolate-72",
+        "name": "Only In Canada dark Chocolate 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--dominicana-72-dark-chocolate",
+        "name": "Dominicana 72% Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--garcia-estate-dark-chocolate-72",
+        "name": "Garcia Estate Dark Chocolate 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--ambanja-dark-chocolate-85",
+        "name": "Ambanja Dark Chocolate 85%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--tupi-dark-chocolate-72",
+        "name": "Tupi Dark Chocolate 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--kilombero-dark-chocolate-72",
+        "name": "Kilombero Dark Chocolate 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--semuliki-dark-chocolate-72",
+        "name": "Semuliki Dark Chocolate 72%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--anise-hyssop-fig",
+        "name": "Anise Hyssop Fig",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--caramel-crush",
+        "name": "Caramel Crush",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--porter-nib-dark-chocolate",
+        "name": "Porter Nib Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--anise-hyssop-fig-dark-chocolate",
+        "name": "Anise Hyssop Fig Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--semuliki-dark-chocolate",
+        "name": "Semuliki Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--maya-mountain-dark-chocolate",
+        "name": "Maya Mountain Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "desbarres--tupi-dark-chocolate",
+        "name": "Tupi Dark Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
       }
     ],
-    "website": "http://www.desbarreschocolate.com"
+    "website": "https://www.desbarreschocolate.com/",
+    "image": "./brands/desbarres.png",
+    "imageSource": "https://www.desbarreschocolate.com/cdn/shop/files/Logo_handcrafted_PNG_32bd2d19-995f-434f-b95c-1ce5ff0051a9.png?height=136&v=1687632296"
   },
   {
     "id": "palette-de-bine",
@@ -828,9 +4341,258 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "palette-de-bine--bine-a-l-erable-polochic-valley-guatemala-70",
+        "name": "Bine à l’érable, Polochic Valley Guatemala 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--fiji-70-ginger-quebec",
+        "name": "Fiji 70% Ginger (Québec)",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--lait-aux-framboises-perou-maranon-60-cacao",
+        "name": "Lait aux framboises, Pérou Marañón 60% cacao",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--lait-aux-fraises-du-quebec-perou-maranon-60-cacao",
+        "name": "Lait aux fraises du Québec, Pérou Marañon 60% cacao",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--tanzanie-cafe-70-kokoa-kamili",
+        "name": "Tanzanie Café 70% Kokoa Kamili",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2019,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2019/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--bines-a-l-erable-wild-bolivia-70",
+        "name": "« Bines à l’érable » Wild Bolivia 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--erable-sapin-wild-bolivia-70",
+        "name": "« érable & sapin » Wild Bolivia 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--hawai-i-o-ahu-north-shore-70",
+        "name": "Hawaiʻi, Oʻahu, North Shore, 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--maya-mountain-belize-72",
+        "name": "Maya Mountain, Belize, 72%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--piment-a-l-erable-vanuatu-75",
+        "name": "Piment À L’érable, Vanuatu 75%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--tuttea-frutthai-70",
+        "name": "Tuttea Frutthai 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--perou-maranon-cafe-70",
+        "name": "Pérou Marañón + café 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--guatemala-cahabon-85",
+        "name": "Guatemala Cahabón 85%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--chuao-venezuela-70",
+        "name": "Chuao Venezuela 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--femmes-exceptionnelles-sel-de-mer-72",
+        "name": "Femmes exceptionnelles + sel de mer 72%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "palette-de-bine--colombie-huila-50-lait-beurre-noisette",
+        "name": "Colombie Huila 50% Lait+Beurre Noisette",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://palettedebine.com"
+    "website": "https://palettedebine.com/",
+    "image": "./brands/palette-de-bine.png",
+    "imageSource": "https://palettedebine.com/wp-content/uploads/2024/10/logo-palette-de-bine-2024-blanc-outline-2.png",
+    "imageBackground": "#38271f"
   },
   {
     "id": "etat-de-choc",
@@ -862,9 +4624,185 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "etat-de-choc--edc-x-khol-vol-01",
+        "name": "édc x khôl - Vol. 01",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--sesame",
+        "name": "Sesame",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          },
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--jasmin-framboise",
+        "name": "Jasmin Framboise",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--superstar-noisette",
+        "name": "Superstar Noisette",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--mais-piment",
+        "name": "Maïs Piment",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--orange",
+        "name": "Orange",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--ultime-banane",
+        "name": "Ultime Banane",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--ultime-noisette",
+        "name": "Ultime Noisette",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--ultime-pistache",
+        "name": "Ultime Pistache",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--erable-miso-riz",
+        "name": "Érable, Miso & Riz",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--tartinade-superstar-noisette",
+        "name": "Tartinade Superstar Noisette",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "etat-de-choc--barre-pistache",
+        "name": "Barre Pistache",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://www.etatdechoc.com"
+    "website": "https://www.etatdechoc.com/",
+    "image": "./brands/etat-de-choc.png",
+    "imageSource": "https://www.etatdechoc.com/cdn/shop/files/ETAT_DE_CHOC_MTL_moir_LOGO_2026.png?v=1791637510&width=400"
   },
   {
     "id": "the-organic-house",
@@ -944,9 +4882,221 @@
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "the-organic-house--tomato-basil-70-cacao",
+        "name": "Tomato Basil 70% Cacao",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--warm-spices-65",
+        "name": "Warm Spices 65%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--lemon-basil-70-wild-bolivia",
+        "name": "Lemon Basil 70% Wild Bolivia",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--strawberry-madagascar-70",
+        "name": "Strawberry Madagascar 70%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--orange-mylk-chocolate-maya-mountain-belize",
+        "name": "Orange Mylk Chocolate - Maya Mountain Belize",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2024/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--mango-chili-dark-70-nicaragua-o-payo",
+        "name": "Mango Chili Dark 70% Nicaragua O’Payo",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--movie-night-60-nicaragua-o-payo",
+        "name": "Movie Night – 60% Nicaragua O’Payo",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--peach-bourbon-70-nicaragua-o-payo",
+        "name": "Peach Bourbon 70% Nicaragua O’Payo",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--lavender-maple-70-cacao",
+        "name": "Lavender & Maple 70% Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--banana-foster-65-cacao",
+        "name": "Banana Foster 65% Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--cup-of-coffee-65-cacao",
+        "name": "Cup of Coffee – 65% Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--thailand-chanthaburi-70-cacao",
+        "name": "Thailand – Chanthaburi – 70% Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--orange-forward-honduras-copan-60",
+        "name": "Orange Forward – Honduras Copan 60%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--maya-mylk-chocolate-55-cacao",
+        "name": "Maya Mylk Chocolate 55% Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "the-organic-house--raspberry-white-chocolate-55-cacao",
+        "name": "Raspberry White Chocolate – 55% Cacao",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://www.theorganichouse.ca"
+    "website": "https://www.theorganichouse.ca/",
+    "image": "./brands/the-organic-house.jpg",
+    "imageSource": "http://www.theorganichouse.ca/cdn/shop/files/Logo_small_with_slogan_5ffb5591-709e-416c-837f-6726d843453f_1200x1200.jpg?v=1632412860"
   },
   {
     "id": "common-ground-cacao",
@@ -1008,6 +5158,96 @@
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "common-ground-cacao--hazelnut-praline-caramel-truffle-chocolate",
+        "name": "Hazelnut Praline & Caramel Truffle Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--cashew-coriander-orange-nougat-truffle-chocolate",
+        "name": "Cashew, Coriander & Orange Nougat Truffle Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--coffee-orange-milk-chocolate-bar-55",
+        "name": "Coffee Orange Milk Chocolate Bar 55%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--mazamari-milk-chocolate-53",
+        "name": "Mazamari Milk Chocolate 53%",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--madre-de-dios-55-milk-chocolate-protein-bar",
+        "name": "Madre de Dios 55% Milk Chocolate Protein Bar",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--durian-sesame-48-milk",
+        "name": "Durian Sesame 48% Milk",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "common-ground-cacao--salitral-100-intense",
+        "name": "Salitral 100% Intense",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
       }
     ],
     "website": "http://www.vancouverpastryschool.com"
@@ -1028,11 +5268,73 @@
             "year": 2026,
             "medal": "bronze",
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "black-jaguar--white-jaguar-macambo-nibs",
+        "name": "White Jaguar Macambo Nibs",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "black-jaguar--wild-forest-sea-salt",
+        "name": "Wild Forest Sea Salt",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "black-jaguar--japanese-genmaicha",
+        "name": "Japanese Genmaicha",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "black-jaguar--55-dark-milk",
+        "name": "55% Dark Milk",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
           }
         ]
       }
     ],
-    "website": "http://www.blackjaguarchocolate.com"
+    "website": "https://blackjaguarchocolate.com/",
+    "image": "./brands/black-jaguar.svg",
+    "imageSource": "https://blackjaguarchocolate.com/cdn/shop/files/Black_Jaguar_logo_fe2feab8-0988-40b0-b80a-f8e18d6ee2df.svg?v=1703395449&width=600"
   },
   {
     "id": "avanaa",
@@ -1040,7 +5342,47 @@
     "region": "Québec",
     "type": "Bean-to-Bar",
     "intro": "小批次、单一产地、现代极简风格",
-    "products": []
+    "products": [
+      {
+        "id": "avanaa--cherry-cherie",
+        "name": "Cherry Cherie",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "avanaa--mocaccino",
+        "name": "Mocaccino",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "avanaa--london-fog",
+        "name": "London Fog",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://avanaa.ca/",
+    "image": "./brands/avanaa.png",
+    "imageSource": "https://avanaa.ca/cdn/shop/files/logo-avana-noir_360x.png?v=1676663173"
   },
   {
     "id": "evertide",
@@ -1048,7 +5390,47 @@
     "region": "Nova Scotia",
     "type": "Bean-to-Bar",
     "intro": "微批次黑巧，姜、青柠等调味",
-    "products": []
+    "products": [
+      {
+        "id": "evertide--semuliki-forest-uganda-75-dark",
+        "name": "Semuliki Forest, Uganda 75% Dark",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "evertide--hot-ginger-lime-75-dark-chocolate",
+        "name": "Hot Ginger Lime 75% Dark Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "evertide--pisa-haiti-75",
+        "name": "Pisa Haiti 75%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://evertidechocolate.ca/",
+    "image": "./brands/evertide.jpg",
+    "imageSource": "https://evertidechocolate.ca/cdn/shop/files/Full_Logo_White_BG.png?v=1707924741&width=600"
   },
   {
     "id": "dwn",
@@ -1056,7 +5438,11 @@
     "region": "Ontario",
     "type": "Chocolate maker",
     "intro": "创意巧克力板、Bonbon、当地食材",
-    "products": []
+    "products": [],
+    "website": "https://dwnchocolate.com/",
+    "image": "./brands/dwn.jpg",
+    "imageSource": "https://dwnchocolate.com/cdn/shop/files/DWN_wordmark_bar_white_260x.png?v=1614396317",
+    "imageBackground": "#38271f"
   },
   {
     "id": "centre-main",
@@ -1064,7 +5450,10 @@
     "region": "Ontario",
     "type": "Chocolate maker",
     "intro": "本地农产品、草本、创意风味",
-    "products": []
+    "products": [],
+    "website": "https://centreandmainchocolate.com/",
+    "image": "./brands/centre-main.svg",
+    "imageSource": "https://centreandmainchocolate.com/wp-content/uploads/2025/07/Centre-and-Main-logo-1.svg"
   },
   {
     "id": "choco-de-lea",
@@ -1084,9 +5473,35 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "choco-de-lea--labrador-tea-apple-caramel-dark-choco",
+        "name": "Labrador Tea, Apple, Caramel dark choco",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          }
+        ]
+      },
+      {
+        "id": "choco-de-lea--oat-m-lk-chocolate",
+        "name": "Oat M!lk Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "https://www.chocodelea.ca/"
+    "website": "https://www.chocodelea.ca/",
+    "image": "./brands/choco-de-lea.png",
+    "imageSource": "https://www.chocodelea.ca/cdn/shop/files/chocodeleabackground_a7452bbd-befa-4208-b185-13f186bb548f.png?v=1729457614&width=778"
   },
   {
     "id": "camilo-s",
@@ -1094,7 +5509,77 @@
     "region": "Québec",
     "type": "Bean-to-Bar",
     "intro": "拉丁美洲产地可可",
-    "products": []
+    "products": [
+      {
+        "id": "camilo-s--camilo-s-chocolate-zorzal-51-dark-milk-chocolate",
+        "name": "Camilo's Chocolate Zorzal 51% Dark Milk Chocolate",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2023/"
+          }
+        ]
+      },
+      {
+        "id": "camilo-s--el-ramonal-70",
+        "name": "El Ramonal 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "camilo-s--zorzal-51-dark-milk",
+        "name": "Zorzal 51% Dark Milk",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "camilo-s--camilo-s-chocolate-zorzal-51-dark-milk",
+        "name": "Camilo’s Chocolate Zorzal 51% dark milk",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "camilo-s--camilo-s-chocolate-zorzal-70",
+        "name": "Camilo’s Chocolate Zorzal 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://camiloschocolate.ca/",
+    "image": "./brands/camilo-s.png",
+    "imageSource": "https://camiloschocolate.ca/cdn/shop/files/Logo_web.png?height=82&v=1728523302"
   },
   {
     "id": "chaleur-b",
@@ -1102,7 +5587,167 @@
     "region": "Québec",
     "type": "Bean-to-Bar",
     "intro": "小批次、单一产地、纯粹黑巧",
-    "products": []
+    "products": [
+      {
+        "id": "chaleur-b--tanzanie-79-organic",
+        "name": "Tanzanie 79% organic",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2025,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2025-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2025-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--maya-mountain-70-organic",
+        "name": "Maya Mountain 70% Organic",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--madagascar-70-organic",
+        "name": "Madagascar 70% Organic",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--lumina-70-organic",
+        "name": "Lumina 70% Organic",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--vegan-white-chocolate",
+        "name": "Vegan White Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          },
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--white-vanilla-chocolate",
+        "name": "White Vanilla Chocolate",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--milk-chocolate-51",
+        "name": "Milk chocolate 51%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--ucayali-72",
+        "name": "Ucayali 72%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--tenebris-70-organic",
+        "name": "Ténébris 70% organic",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "chaleur-b--vegan-chocolate-51",
+        "name": "Vegan chocolate 51%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://probdq.com/pages/chaleurb",
+    "image": "./brands/chaleur-b.svg",
+    "imageSource": "https://probdq.com/cdn/shop/files/Probdq_Logo_ChaleurB_d61ab295-f029-479b-9e8d-af6504086502.svg?v=1710436629&width=1500"
   },
   {
     "id": "chocolat-dicitte",
@@ -1110,7 +5755,10 @@
     "region": "Québec",
     "type": "Bean-to-Bar",
     "intro": "精品产地巧克力",
-    "products": []
+    "products": [],
+    "website": "https://chocolatdicitte.com/",
+    "image": "./brands/chocolat-dicitte.jpg",
+    "imageSource": "https://chocolatdicitte.com/cdn/shop/files/LOGO_CD_300x300.jpg?v=1614352844"
   },
   {
     "id": "cocoaro",
@@ -1130,9 +5778,23 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "cocoaro--raspberry-vanilla",
+        "name": "Raspberry & Vanilla",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://cocoaro.ca"
+    "website": "https://cocoaro.ca/",
+    "image": "./brands/cocoaro.png",
+    "imageSource": "https://cocoaro.ca/wp-content/uploads/2017/09/COCOAROlogo-web-237x47.png"
   },
   {
     "id": "finnia",
@@ -1140,7 +5802,10 @@
     "region": "Ontario",
     "type": "Bean-to-Bar",
     "intro": "单一产地、加拿大枫糖、奶巧",
-    "products": []
+    "products": [],
+    "website": "https://www.finniachocolate.shop/",
+    "image": "./brands/finnia.png",
+    "imageSource": "https://supportontariomade.ca/ajax/thumb/?sizex=800&file=import-15941.png"
   },
   {
     "id": "schoki",
@@ -1160,9 +5825,59 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "schoki--72-tanzania",
+        "name": "72% Tanzania",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "schoki--72-republic-dominican",
+        "name": "72% Republic Dominican",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "schoki--85-nicaragua",
+        "name": "85% Nicaragua",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "schoki--62-dark-milk-cocoa-nibs",
+        "name": "62% Dark Milk & Cocoa Nibs",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://www.schokichocolate.com"
+    "website": "https://www.schokichocolate.com/",
+    "image": "./brands/schoki.jpg",
+    "imageSource": "https://www.schokichocolate.com/cdn/shop/files/Screen_Shot_2022-07-05_at_2.31.11_PM_900x.png?v=1657056685"
   },
   {
     "id": "living-lotus",
@@ -1170,7 +5885,10 @@
     "region": "British Columbia",
     "type": "Bean-to-Bar",
     "intro": "植物基、单一产地巧克力",
-    "products": []
+    "products": [],
+    "website": "https://www.livinglotus.net/",
+    "image": "./brands/living-lotus.png",
+    "imageSource": "https://www.livinglotus.net/wp-content/uploads/2021/07/LL_LOGO_A_COLOUR-removebg-preview.png"
   },
   {
     "id": "habitual",
@@ -1186,7 +5904,10 @@
     "region": "British Columbia",
     "type": "Bean-to-Bar",
     "intro": "秘鲁可可、产地风味",
-    "products": []
+    "products": [],
+    "website": "https://www.cacaolife.com/",
+    "image": "./brands/cacao-life.png",
+    "imageSource": "https://static.wixstatic.com/media/d65a39_6c49369eb36343c28240d67833510262~mv2.png/v1/fill/w_246,h_72,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Caco%20Life.png"
   },
   {
     "id": "monde-du-chocolat",
@@ -1230,9 +5951,47 @@
             "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "monde-du-chocolat--yuzu-mango-coconut",
+        "name": "Yuzu Mango Coconut",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "gold",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "monde-du-chocolat--lychee-sake",
+        "name": "Lychee Sake",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "monde-du-chocolat--raspberry-vanilla",
+        "name": "Raspberry Vanilla",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
       }
     ],
-    "website": "http://www.mondeduchocolat.com"
+    "website": "https://www.mondeduchocolat.com/",
+    "image": "./brands/monde-du-chocolat.png",
+    "imageSource": "http://static1.squarespace.com/static/5d61a2d401b56b00013dcd2e/t/61aae6c02a5a2d6540f29873/1638590145036/image1.png?format=1500w"
   },
   {
     "id": "beta5",
@@ -1240,7 +5999,71 @@
     "region": "British Columbia",
     "type": "Bonbon",
     "intro": "现代甜点师风格，几何造型、多层夹心",
-    "products": []
+    "products": [
+      {
+        "id": "beta5--gingerbread-stroopwafel",
+        "name": "Gingerbread Stroopwafel",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "beta5--technicolour-crunch",
+        "name": "Technicolour Crunch",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "beta5--kimchi-fried-rice",
+        "name": "Kimchi Fried Rice",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "beta5--gingerbread-caramel",
+        "name": "Gingerbread Caramel",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://shop.beta5chocolates.com/",
+    "image": "./brands/beta5.png",
+    "imageSource": "https://shop.beta5chocolates.com/cdn/shop/files/logo-2024_web-black_140x.png?v=1714677618"
   },
   {
     "id": "jacek",
@@ -1248,7 +6071,102 @@
     "region": "Alberta",
     "type": "Bonbon",
     "intro": "创意甜点、焦化黄油、坚果、茶香",
-    "products": []
+    "products": [
+      {
+        "id": "jacek--70-dominican-republic",
+        "name": "70% Dominican Republic",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "jacek--90-dominican-republic",
+        "name": "90% Dominican Republic",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "jacek--the-edmund",
+        "name": "The Edmund",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2018,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2018/"
+          }
+        ]
+      },
+      {
+        "id": "jacek--espresso-bar",
+        "name": "Espresso Bar",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2024,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-usa-canada-bean-to-bar-and-craft-chocolatier-competition-2024-winners/"
+          }
+        ]
+      },
+      {
+        "id": "jacek--colombia-70",
+        "name": "Colombia – 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "jacek--dominican-republic-70",
+        "name": "Dominican Republic – 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "jacek--whisky-70",
+        "name": "Whisky – 70%",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://jacekchocolate.com/",
+    "image": "./brands/jacek.png",
+    "imageSource": "https://jacekchocolate.com/cdn/shop/files/header_logo_white.png?v=1622579494&width=140",
+    "imageBackground": "#38271f"
   },
   {
     "id": "the-chocolate-lab",
@@ -1256,7 +6174,35 @@
     "region": "Alberta",
     "type": "Bonbon",
     "intro": "现代手绘 Bonbon、实验性风味",
-    "products": []
+    "products": [
+      {
+        "id": "the-chocolate-lab--nicaragua-70",
+        "name": "Nicaragua 70",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "the-chocolate-lab--vietnam-70",
+        "name": "Vietnam 70",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      }
+    ],
+    "website": "https://chocolatelab.ca/",
+    "image": "./brands/the-chocolate-lab.gif",
+    "imageSource": "https://chocolatelab.ca/wp-content/uploads/2025/08/CL_logo_web_new-400x82-2.gif"
   },
   {
     "id": "wild-sweets",
@@ -1264,7 +6210,81 @@
     "region": "British Columbia",
     "type": "Bonbon",
     "intro": "专业巧克力师、分子料理及现代甜点工艺",
-    "products": []
+    "products": [
+      {
+        "id": "wild-sweets--tanzania-kokoa-kamili",
+        "name": "Tanzania Kokoa Kamili",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "wild-sweets--trinidad-rio-claro",
+        "name": "Trinidad Rio Claro",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2022,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2022/"
+          },
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "wild-sweets--wild-sweets-bean-to-bar-hot-chocolate-mix",
+        "name": "Wild Sweets® Bean To Bar Hot Chocolate Mix",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2021,
+            "medal": "silver",
+            "source": "https://academyofchocolate.org.uk/awards/2021/"
+          }
+        ]
+      },
+      {
+        "id": "wild-sweets--wild-sweets-tanzania",
+        "name": "Wild Sweets® Tanzania",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2020,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2020/"
+          }
+        ]
+      },
+      {
+        "id": "wild-sweets--dominican-republic",
+        "name": "Dominican Republic",
+        "awards": [
+          {
+            "competition": "ICA · Americas",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/americas/americas-bean-to-bar-and-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      }
+    ],
+    "website": "https://www.dcduby.com/"
   },
   {
     "id": "guild-chocolates",
@@ -1296,9 +6316,89 @@
             "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-bean-to-bar-and-craft-chocolatier-competition-2026-winners/"
           }
         ]
+      },
+      {
+        "id": "guild-chocolates--spice-bush-bonbon",
+        "name": "Spice Bush Bonbon",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2026,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2026/"
+          }
+        ]
+      },
+      {
+        "id": "guild-chocolates--mango-hibiscus-bonbon",
+        "name": "Mango Hibiscus Bonbon",
+        "awards": [
+          {
+            "competition": "AoC",
+            "year": 2025,
+            "medal": "bronze",
+            "source": "https://academyofchocolate.org.uk/awards/2025/"
+          }
+        ]
+      },
+      {
+        "id": "guild-chocolates--haskap-strawberry-goat-cheese",
+        "name": "Haskap, Strawberry, Goat Cheese",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          },
+          {
+            "competition": "ICA · World",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/world-final-competitions/world-final-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "guild-chocolates--revolution-earl-grey",
+        "name": "Revolution: Earl Grey",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "gold",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "guild-chocolates--revolution-coffee",
+        "name": "Revolution: Coffee",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "silver",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
+      },
+      {
+        "id": "guild-chocolates--revolution-passion-praline",
+        "name": "Revolution: Passion Praline",
+        "awards": [
+          {
+            "competition": "ICA · Canada",
+            "year": 2023,
+            "medal": "bronze",
+            "source": "https://enter.chocolateawards.com/competitions/canadian/canadian-craft-chocolatier-competition-2023-winners/"
+          }
+        ]
       }
     ],
-    "website": "http://www.guildchocolates.com"
+    "website": "https://www.guildchocolates.com/",
+    "image": "./brands/guild-chocolates.png",
+    "imageSource": "https://www.guildchocolates.com/uploads/1/2/6/2/126221143/published/old-guild-logo.png?1742432415"
   },
   {
     "id": "the-jewelled-cocoa-bean",
@@ -1326,7 +6426,9 @@
         ]
       }
     ],
-    "website": "http://www.thejewelledcocoabean.com"
+    "website": "https://thejewelledcocoabean.com/",
+    "image": "./brands/the-jewelled-cocoa-bean.png",
+    "imageSource": "http://thejewelledcocoabean.com/cdn/shop/files/Untitled_design_8.png?height=628&pad_color=fff&v=1692562985&width=1200"
   },
   {
     "id": "chocolat-boreal",
@@ -1334,7 +6436,10 @@
     "region": "Québec",
     "type": "Bonbon",
     "intro": "创意手工巧克力、北方风味",
-    "products": []
+    "products": [],
+    "website": "https://chocolatboreal.com/",
+    "image": "./brands/chocolat-boreal.png",
+    "imageSource": "https://chocolatboreal.com/cdn/shop/files/CHO_Chocolat_boreal-logo-3-noir-trans_1600x.png?v=1652806756"
   },
   {
     "id": "chocolats-favoris",
@@ -1342,7 +6447,10 @@
     "region": "Québec",
     "type": "Bonbon",
     "intro": "大众精品、巧克力蘸酱及夹心",
-    "products": []
+    "products": [],
+    "website": "https://www.chocolatsfavoris.com/en",
+    "image": "./brands/chocolats-favoris.svg",
+    "imageSource": "https://www.chocolatsfavoris.com/vite/assets/logo-en-qJeFR-MH.svg"
   },
   {
     "id": "anna-stubbe",
@@ -1350,7 +6458,10 @@
     "region": "Ontario",
     "type": "Bonbon",
     "intro": "德式家族工艺、传统松露",
-    "products": []
+    "products": [],
+    "website": "https://www.annastubbechocolates.com/",
+    "image": "./brands/anna-stubbe.png",
+    "imageSource": "https://www.annastubbechocolates.com/uploads/b/26707480-db92-11eb-8e33-83dda92c84c4/Hero%20Banner%20-%20Anna%20Stubbe%20Chocolates%20-%20Ottawa%20-%20Without%20Text.png"
   },
   {
     "id": "constance-popp",
@@ -1358,7 +6469,11 @@
     "region": "Manitoba",
     "type": "Bonbon",
     "intro": "手工巧克力、加拿大本地食材",
-    "products": []
+    "products": [],
+    "website": "https://constancepopp.com/",
+    "image": "./brands/constance-popp.png",
+    "imageSource": "https://constancepopp.com/cdn/shop/files/ConstancePopp_Logo__box_reverse_1dc7c43d-eff7-483a-82ed-9d66d10ae120_200x.png?v=1618955756",
+    "imageBackground": "#38271f"
   },
   {
     "id": "rogers-chocolates",
@@ -1366,7 +6481,10 @@
     "region": "British Columbia",
     "type": "Bonbon",
     "intro": "百年传统品牌，奶油夹心、Victoria Creams",
-    "products": []
+    "products": [],
+    "website": "https://www.rogerschocolates.com/Home",
+    "image": "./brands/rogers-chocolates.svg",
+    "imageSource": "https://www.rogerschocolates.com/imagelib/default-source/default-album/group-247.svg?sfvrsn=6ad25e26_0"
   },
   {
     "id": "purdys",
@@ -1374,6 +6492,8 @@
     "region": "British Columbia",
     "type": "Bonbon",
     "intro": "大众高级巧克力，榛子夹心、性价比",
-    "products": []
+    "products": [],
+    "image": "./brands/purdys.png",
+    "imageSource": "https://www.purdys.com/media/logo/stores/1/purdys-chocolatier-logo.png"
   }
 ]
