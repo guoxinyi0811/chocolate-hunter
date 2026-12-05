@@ -20,6 +20,8 @@ Node.js 24：`npm ci`、`npm run dev`。验证：`npm test`、`npm run build`。
 
 品牌独立 URL：`/#/brand/<id>`，支持直接打开、刷新和浏览器返回。部署 `dist/` 到任意 HTTPS 静态托管；GitHub Actions 自动验证测试与构建。Sites 配置在 `.openai/hosting.json`。
 
+GitHub Pages 使用 `.github/workflows/pages.yml`，每次推送 `main` 自动测试、构建并发布。仓库 Settings → Pages 的 Source 需设置为 GitHub Actions。相对资源路径和 hash 路由支持 `/chocolate-hunter/` 子目录；PWA 与离线缓存限定在这个子目录。GitHub Pages 网址为 `https://guoxinyi0811.github.io/chocolate-hunter/`（以部署成功为准）。从 Sites 迁移时，先在旧网站导出备份，再在新网址导入；两者的浏览器存储独立。
+
 PWA manifest、192/512px 图标及构建生成的 service worker 支持添加到主屏幕与离线打开。先在线访问以缓存，主屏幕安装方式取决于浏览器。私人 Sites 的登录由托管服务负责，安装应用不会绕过登录。
 
 `scripts/import-seed.mjs` 为首批导入脚本，依赖原始附件，只作为来源追溯；日常直接维护 JSON。`scripts/build-offline.mjs` 在构建后用内容哈希生成缓存版本。
